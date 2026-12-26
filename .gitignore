@@ -1,0 +1,30 @@
+# User-provided input files and potentially sensitive documents
+**/input/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+myvenv/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Generated vector database
+**/chroma_store/
+
+# Secrets and local environment settings
+.env
+.env.*
+!.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
