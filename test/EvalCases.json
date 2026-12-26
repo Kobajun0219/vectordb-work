@@ -1,0 +1,14 @@
+[
+  {
+    "id": "childcare-start",
+    "question": "育児休業はいつからとれる？",
+    "expected_keywords": ["育児休業"],
+    "expected_sources": ["1-07.育児休業規程.pdf"]
+  },
+  {
+    "id": "overtime-limit",
+    "question": "時間外労働の上限は？",
+    "expected_keywords": ["45", "360"],
+    "expected_sources": ["1-01.就業規則.pdf"]
+  }
+]
