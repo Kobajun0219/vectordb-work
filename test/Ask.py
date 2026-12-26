@@ -5,8 +5,8 @@ import chromadb
 client = chromadb.PersistentClient(path="./chroma_store")
 collection = client.get_or_create_collection(name="pdf_knowledge")
 
-question = "就業規則をおしえて"
-res = collection.query(query_texts=[question], n_results=3)
+question = "育児休業はいつからとれる？"
+res = collection.query(query_texts=[question], n_results=10)
 
 contexts = []
 for doc, meta in zip(res["documents"][0], res["metadatas"][0]):

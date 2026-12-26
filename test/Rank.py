@@ -7,8 +7,8 @@ print("登録チャンク数:", collection.count())
 
 # 検索テスト（まずはLLMなしで上位チャンクを目視確認）
 res = collection.query(
-    query_texts=["平均労働時間"],
-    n_results=3,
+    query_texts=["時間外労働 上限 45時間"],
+    n_results=5,
     include=["documents", "metadatas", "distances"],
 )
 
